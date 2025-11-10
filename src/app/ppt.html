@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Nempo × DPRD Garut — Presentasi Kolaborasi</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0d0e10;
+  --fg:#f8f4ee;
+  --muted:#d0c7b9;
+  --accent:#0b73a3;   /* Biru Nempo */
+  --accent2:#fac36b;  /* Emas Nempo */
+  --panel:rgba(255,255,255,.08);
+}
+
+/* GLOBAL */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:"Red Hat Display",sans-serif;
+  background:var(--bg);
+  color:var(--fg);
+  overflow:hidden;
+}
+
+/* BACKGROUND TEXTURE */
+.slide{
+  background:
+    radial-gradient(1500px 800px at 10% -10%, rgba(11,115,163,.23), transparent 60%),
+    radial-gradient(1200px 700px at 120% 120%, rgba(250,195,107,.17), transparent 60%),
+    url('https://www.transparenttextures.com/patterns/asfalt-dark.png'),
+    linear-gradient(180deg,#131415,#0c0c0e);
+  background-blend-mode:screen,screen,overlay,normal;
+}
+
+/* TEXT */
+h1,h2,h3{line-height:1.1;font-weight:700;}
+h1{font-size:clamp(2.7rem,6.5vw,5.4rem);}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem);}
+h3{font-size:clamp(1.45rem,2.3vw,2.2rem);color:var(--accent);font-weight:600;}
+p{margin-top:.65em;font-size:1.22rem;line-height:1.65;}
+ul,ol{margin-top:1em;font-size:1.18rem;line-height:1.6;padding-left:1.4em;}
+li{margin:.35em 0;}
+
+/* SLIDE BEHAVIOR */
+.deck{position:relative;height:100vh;}
+.slide{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  padding:6vw 8vw;opacity:0;transform:translateY(40px);transition:.6s ease;
+}
+.slide.active{opacity:1;transform:translateY(0);}
+.content{max-width:1200px;margin:auto;}
+
+/* TAGLINE & CHIPS */
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.95rem;color:var(--muted);margin-bottom:.9rem;font-weight:600;}
+.chips{display:flex;gap:10px;margin-top:1.2rem;flex-wrap:wrap;}
+.chip{padding:.45em .9em;border-radius:999px;font-size:.95rem;background:var(--panel);border:1px solid rgba(255,255,255,.15);}
+
+/* TABLE */
+table{width:100%;margin-top:1.8rem;border-collapse:collapse;}
+th{
+  background:var(--accent);
+  color:#fff;
+  padding:14px 16px;
+  font-weight:600;
+  text-align:left;
+  font-size:1.05rem;
+}
+td{
+  padding:14px 16px;
+  background:var(--panel);
+  border:1px solid rgba(255,255,255,.18);
+  font-size:1.12rem;
+  vertical-align:top;
+  border-radius:6px;
+}
+
+/* HUD */
+#num{position:fixed;top:16px;right:20px;padding:.35em .7em;font-size:.97rem;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);border-radius:8px;z-index:20;}
+.hud{position:fixed;left:0;right:0;bottom:18px;display:flex;justify-content:center;z-index:20;}
+.progress{width:min(72vw,1100px);height:6px;background:#3c3c3c;border-radius:4px;overflow:hidden;}
+.bar{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:.3s;}
+
+/* NAV */
+.nav-zones{position:fixed;inset:0;display:grid;grid-template-columns:1fr 1fr;z-index:25;}
+.nav-zones div{cursor:pointer;}
+
+/* PRINT */
+@media print{
+  #num,.hud,.nav-zones{display:none;}
+  .slide{position:static;opacity:1;height:auto;page-break-after:always;}
+}
+</style>
+</head>
+<body>
+
+<div class="deck" id="deck">
+
+<!-- 1: HERO -->
+<section class="slide active">
+  <div class="content">
+    <div class="kicker">Silaturahmi & Arah Kolaborasi</div>
+    <h1>Nempo × <span style="color:var(--accent2)">DPRD Garut</span></h1>
+    <p style="color:var(--muted);font-size:1.32rem;">Gerakan Ekosistem Kreatif: Wisata • UMKM • Seni-Budaya • Karir Anak Muda</p>
+    <div class="chips">
+      <span class="chip">Ekosistem Berbasis Komunitas</span>
+      <span class="chip">Tanpa Minta Anggaran</span>
+      <span class="chip">Siap Dijalankan Bertahap</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2: APA ITU NEMPO -->
+<section class="slide">
+  <div class="content">
+    <h2>Apa Itu Nempo?</h2>
+    <p><b>Nempo</b> adalah ekosistem kreatif yang menghubungkan potensi wisata, UMKM, seni-budaya, komunitas, dan anak muda menjadi ruang kolaborasi yang saling menguatkan.</p>
+
+    <h3 style="margin-top:1.4rem;">Visi</h3>
+    <p><b>Garut yang kreatif, berdaya, maju secara ekonomi, dan bangga pada identitas budayanya.</b></p>
+
+    <h3 style="margin-top:1.4rem;">Misi</h3>
+    <ul>
+      <li>Menghubungkan potensi lokal agar saling menguatkan</li>
+      <li>Menyediakan ruang tampil & ruang belajar bagi komunitas & talenta</li>
+      <li>Mendorong UMKM naik kelas melalui branding & digitalisasi</li>
+      <li>Membuka peluang karir tanpa harus merantau</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="content">
+    <h2>Latar Belakang</h2>
+    <p>Garut kaya potensi, namun belum terintegrasi dalam satu ekosistem yang saling menguatkan.</p>
+    <ul>
+      <li>Wisata, UMKM, dan seni berjalan sendiri-sendiri</li>
+      <li>Dampak ekonomi belum optimal</li>
+      <li>Narasi kota belum kuat</li>
+      <li>Banyak anak muda merasa masa depan ada di luar daerah</li>
+    </ul>
+    <p><b>Nempo hadir → Menghubungkan Potensi → Menjadi Ekosistem → Menjadi Peluang Nyata.</b></p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="content">
+    <h2>Ekosistem Nempo</h2>
+    <h3>Nempo Garut</h3><p>Portal informasi wisata, UMKM & event daerah.</p>
+    <h3 style="margin-top:1rem;">Nempo Creative</h3><p>Branding & produksi konten berbasis identitas lokal.</p>
+    <h3 style="margin-top:1rem;">Kadangu</h3><p>Ruang seni, ekspresi, serta regenerasi talenta lokal.</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="content">
+    <h2>Arah Besar</h2>
+    <ul>
+      <li>Peta potensi kota terintegrasi</li>
+      <li>Talent hub: talenta ↔ peluang kerja</li>
+      <li>Marketplace kolaborasi UMKM & komunitas</li>
+    </ul>
+    <p><i>Tujuan: Anak muda dapat berkembang & bekerja dari Garut — tanpa harus merantau.</i></p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="content">
+    <h2>Program Strategis 2025–2026</h2>
+    <table>
+      <tr><th>Program</th><th>Dampak</th></tr>
+      <tr><td>Portal Wisata & UMKM</td><td>Informasi jelas, belanja lokal naik</td></tr>
+      <tr><td>Teman Lokal Garut</td><td>Wisata humanis & berinteraksi</td></tr>
+      <tr><td>Kadangu Showcase</td><td>Ruang seni aktif kembali</td></tr>
+      <tr><td>Skill Class</td><td>Anak muda siap kerja digital</td></tr>
+      <tr><td>Festival Kolaborasi</td><td>Identitas kota menguat</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="content">
+    <h2>Harapan Kolaborasi</h2>
+    <p><b>Tidak meminta anggaran.</b></p>
+    <ol>
+      <li>Legitimasi gerakan</li>
+      <li>Akses koordinasi lintas dinas</li>
+      <li>Dilibatkan dalam agenda daerah</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="content">
+    <h2>PROGRAM KOLABORASI NEMPO × DPRD GARUT</h2>
+    <p class="muted">Siap dijalankan bertahap</p>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="content">
+    <h2>A. Program Prioritas</h2>
+    <table>
+      <tr><th>Program</th><th>Peran DPRD</th><th>Dampak</th></tr>
+      <tr><td>Peta Wisata & UMKM</td><td>Koordinasi lintas dinas</td><td>Wisata & UMKM bergerak</td></tr>
+      <tr><td>Kadangu Showcase</td><td>Ruang & izin publik</td><td>Komunitas kreatif tumbuh</td></tr>
+      <tr><td>Teman Lokal Garut</td><td>Sinergi desa wisata</td><td>Wisata berkarakter ramah</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="content">
+    <h2>B. Pemerataan Wilayah</h2>
+    <table>
+      <tr><th>Program</th><th>Dampak</th></tr>
+      <tr><td>Nempo Masuk Desa</td><td>Potensi desa terlihat & dihidupkan</td></tr>
+      <tr><td>Satu Showcase Satu Kecamatan</td><td>Ekonomi lokal bergerak</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="content">
+    <h2>C. Pengembangan Karir & Startup Lokal</h2>
+    <table>
+      <tr><th>Program</th><th>Output</th></tr>
+      <tr><td>Inkubasi Karir</td><td>Portofolio → Kerja</td></tr>
+      <tr><td>Creative Internship Hub</td><td>Talenta ↔ UMKM</td></tr>
+      <tr><td>Nempo Tech Lab</td><td>Startup Digital Lokal Garut</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 12 — PENUTUP TANPA JUDUL -->
+<section class="slide">
+  <div class="content">
+    <p style="font-size:1.4rem;line-height:1.75;">
+      “Kami tidak datang hanya membawa ide — tetapi sistem kerja yang sudah berjalan.
+      Yang kami butuhkan bukan anggaran, tetapi ruang bergerak dan dukungan koordinasi.
+      Tujuan akhirnya sederhana:
+      <b>Garut berkembang karena masyarakat & anak mudanya bergerak bersama.</b>”
+    </p>
+  </div>
+</section>
+
+</div>
+
+<div id="num">1</div>
+<div class="hud"><div class="progress"><div class="bar"></div></div></div>
+<div class="nav-zones"><div id="prev"></div><div id="next"></div></div>
+
+<script>
+let s=[...document.querySelectorAll('.slide')],i=0,num=document.getElementById('num'),bar=document.querySelector('.bar');
+function go(n){i=Math.max(0,Math.min(n,s.length-1));s.forEach((x,j)=>x.classList.toggle('active',j===i));num.textContent=i+1;bar.style.width=(i/(s.length-1))*100+"%";}
+document.getElementById('next').onclick=()=>go(i+1);
+document.getElementById('prev').onclick=()=>go(i-1);
+document.onkeydown=e=>{if(e.key==="ArrowRight"||e.key===" ")go(i+1);if(e.key==="ArrowLeft")go(i-1);}
+go(0);
+</script>
+
+</body>
+</html>
